@@ -1,4 +1,4 @@
-# Codeer - editing evolved.
+# Codeer editor.
 The editor built on top of the same microsoft's vscode source code it evolved into a newly lightweight editor
 
 # Download
