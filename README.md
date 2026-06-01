@@ -7,7 +7,7 @@ Download the editor available on windows and linux for amd(x64) machines, see th
 # Development
 If you need to build your own vscode, please go to the official microsoft's vscode repository and follow their [instructions](https://github.com/microsoft/vscode/wiki/How-to-Contribute)
 
-This repo is not for development
+<i>This repo is not for development</i>
 
 # License
 Licensed under the [MIT](LICENSE.txt) license.
