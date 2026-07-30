@@ -1,3 +1,9 @@
+# THE REPOSITORY AND ITS CONTENT WILL BE NO LONGER MAINTAINED STARTING FROM 30/7/2026.
+
+# CONSIDER LOOKING FOR OTHER ALTERNATIVES LIKE original [https://github.com/microsoft/vscode](vscode) from microsoft, or other forks
+
+------------------------------------------------------------------------------
+
 # Codeer editor.
 The editor built on top of the same microsoft's vscode source code it evolved into a newly lightweight editor
 
