@@ -1,6 +1,6 @@
 # THE REPOSITORY AND ITS CONTENT WILL BE NO LONGER MAINTAINED STARTING FROM 30/7/2026.
 
-# CONSIDER LOOKING FOR OTHER ALTERNATIVES LIKE original [https://github.com/microsoft/vscode](vscode) from microsoft, or other forks
+# CONSIDER LOOKING FOR OTHER ALTERNATIVES LIKE original [vscode](https://github.com/microsoft/vscode) from microsoft, or other forks
 
 ------------------------------------------------------------------------------
 
